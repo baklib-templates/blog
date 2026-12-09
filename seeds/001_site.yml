@@ -22,6 +22,5 @@ site:
       <a href="/s/about" class="text-white hover:underline">Theme guide</a>
       <a href="https://www.baklib.cn" class="text-white hover:underline" target="_blank" rel="noopener noreferrer">Baklib</a>
 
-    # Site tags (`site.tags`) are NOT stored in theme settings.
-    # Create tags in admin or via API, then attach them on articles with the page template tag picker.
-    # Demo tag names used in seeds/002_pages.yml: Blog, News, Announcement, Notice, Tutorial
+    # Page seeds list flat tag names (seeds/002_pages.yml). Initialization reuses or
+    # creates those site tags and stores their iids. Demo names: Blog, News, Announcement, Notice, Tutorial

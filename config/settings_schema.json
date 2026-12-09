@@ -4,7 +4,7 @@
     "theme_name": "blog",
     "theme_label": "t:schema.theme_label",
     "theme_description": "t:schema.theme_description",
-    "theme_version": "2.0.2",
+    "theme_version": "2.0.3",
     "theme_syntax_version": "v2",
     "theme_scope": "cms",
     "theme_author": "Baklib",
@@ -140,6 +140,55 @@
         "info": "t:schema.custom_html.settings.footer_menu_html.info",
         "rows": 6,
         "placeholder": "t:schema.custom_html.settings.footer_menu_html.placeholder"
+      }
+    ]
+  },
+  {
+    "name": "t:schema.ai_chat.title",
+    "settings": [
+      {
+        "id": "enable_ai_chat_search",
+        "type": "checkbox",
+        "label": "t:schema.ai_chat.enable_ai_chat_search.label",
+        "info": "t:schema.ai_chat.enable_ai_chat_search.info",
+        "default": true
+      },
+      {
+        "id": "ai_search_completed_text",
+        "type": "text",
+        "label": "t:schema.ai_chat.ai_search_completed_text.label",
+        "info": "t:schema.ai_chat.ai_search_completed_text.info"
+      }
+    ]
+  },
+  {
+    "name": "t:schema.weixin_share.title",
+    "settings": [
+      {
+        "id": "weixin_app_id",
+        "type": "text",
+        "label": "t:schema.weixin_share.weixin_app_id.label",
+        "info": "t:schema.weixin_share.weixin_app_id.info"
+      },
+      {
+        "id": "weixin_app_secret",
+        "type": "text",
+        "label": "t:schema.weixin_share.weixin_app_secret.label",
+        "info": "t:schema.weixin_share.weixin_app_secret.info"
+      },
+      {
+        "id": "weixin_enabled",
+        "type": "checkbox",
+        "label": "t:schema.weixin_share.weixin_enabled.label",
+        "default": false,
+        "info": "t:schema.weixin_share.weixin_enabled.info"
+      },
+      {
+        "id": "weixin_debug",
+        "type": "checkbox",
+        "label": "t:schema.weixin_share.weixin_debug.label",
+        "default": false,
+        "info": "t:schema.weixin_share.weixin_debug.info"
       }
     ]
   }

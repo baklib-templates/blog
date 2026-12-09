@@ -18,6 +18,8 @@
     {%# Enable for low-code platform dev: uncomment the line below %}
     {% if false %} {{ 'javascripts/cdn.tailwindcss.js' | asset_url | script_tag: data-turbo-track: 'reload' }} {% endif %}
     {{ site.settings.head_html }}
+    {% weixin_share_tag app_id: site.settings.weixin_app_id, app_secret: site.settings.weixin_app_secret, debug: site.settings.weixin_debug, enabled: site.settings.weixin_enabled %}
+
   </head>
   <body id="js--body" class="flex min-h-screen flex-col bg-base-100 antialiased text-base-content">
     <div class="flex-0">

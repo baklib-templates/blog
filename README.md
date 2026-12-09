@@ -1,5 +1,18 @@
 # Baklib CMS — Blog theme
 
+[简体中文](README.zh-CN.md) | English
+
+This is an article site (identifier `blog`, scope cms). Use it for posts, news, and announcements. Skip it for a brochure homepage or a knowledge base.
+
+| File | Read it to learn |
+| --- | --- |
+| [docs/README.md](docs/README.md) | Index of the docs |
+| [docs/overview.md](docs/overview.md) | What it is, and when to use it |
+| [docs/structure.md](docs/structure.md) | Two home layouts and article pages |
+| [docs/schema.md](docs/schema.md) | Field ids, and which ones are writable |
+| [docs/usage.md](docs/usage.md) | How to set the site up |
+| [docs/activation.yml](docs/activation.yml) | Get-started arrangement recipe |
+
 A lightweight **blog / news / announcements** theme for Baklib-powered sites. It ships with two home layouts (card grid and list), article pages with tags and optional feedback, search, and Tailwind CSS–based styling.
 
 Template Git URL: https://github.com/baklib-templates/blog

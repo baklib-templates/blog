@@ -1,0 +1,76 @@
+skill:
+  version: 2
+  preset: blog
+  writer: site_pages
+  summary: 文章列表、作者、日期和标签，直接管理文章。
+  home:
+    template: index
+    hero_fields:
+    - description
+    slots: 0
+  navigation: {}
+  site_fields:
+  - logo_url
+  - is_allow_feedback
+  - is_show_visit_count
+  - is_allow_header
+  - is_allow_footer
+  - enable_ai_chat_search
+  - ai_search_completed_text
+  page_types:
+  - template: feedback_error_turbo_stream
+    role: feedback_error_turbo_stream
+    writable: []
+  - template: feedback_success_turbo_stream
+    role: feedback_success_turbo_stream
+    writable: []
+  - template: feedback_turbo_stream
+    role: feedback_turbo_stream
+    writable: []
+  - template: index
+    role: index
+    writable:
+    - title
+    - description
+    - hero_image_url
+  - template: index.list
+    role: index.list
+    writable:
+    - title
+    - description
+    - hero_image_url
+  - template: page
+    role: page
+    writable:
+    - title
+    - description
+    - tags
+    - thumb_image_url
+    - content
+  - template: search
+    role: search
+    writable: []
+  - template: tag
+    role: tag
+    writable: []
+  limits:
+    channels: 20
+    pages: 100
+  industries: []
+  content_model:
+    hierarchy:
+    - page
+    body_field: content
+    default_access: public
+    source_of_truth: site_pages
+    boundaries:
+    - 不虚构作者与发布日期
+  customization:
+    mode: organization_candidate
+    protected:
+    - content_model
+    - source_references
+    - permissions
+    - identity
+    - forms
+    - dam_references

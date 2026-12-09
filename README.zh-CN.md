@@ -1,5 +1,18 @@
 # Baklib CMS — 博客主题（简体中文说明）
 
+[English](README.md) | 简体中文
+
+这是文章站点（标识 `blog`，范围 cms）。适合博客、新闻和公告。不适合公司宣传册，也不适合知识库。
+
+| 文件 | 读它是为了 |
+| --- | --- |
+| [docs/README.md](docs/README.md) | 分册目录 |
+| [docs/overview.md](docs/overview.md) | 是什么、什么场合用 |
+| [docs/structure.md](docs/structure.md) | 两套首页和文章页 |
+| [docs/schema.md](docs/schema.md) | 字段 id，以及能不能改 |
+| [docs/usage.md](docs/usage.md) | 建站后怎么配 |
+| [docs/activation.yml](docs/activation.yml) | 快速开始的编排配方 |
+
 面向 Baklib 站点的轻量 **博客 / 新闻 / 公告** 主题：提供两种首页（卡片网格与列表）、带标签与可选反馈的文章页、搜索与标签列表页，样式基于 Tailwind CSS。
 
 模板 git 地址：https://github.com/baklib-templates/blog

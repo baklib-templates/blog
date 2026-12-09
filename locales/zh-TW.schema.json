@@ -108,5 +108,35 @@
         "placeholder": "通常在這裡插入公司其他網站的外部導航鏈接、友情鏈接、SEO 優化鏈接等"
       }
     }
+  },
+  "weixin_share": {
+    "title": "微信配寘",
+    "weixin_app_id": {
+      "label": "開發者ID（AppID）",
+      "info": "<a href='https://mp.weixin.qq.com/cgi-bin/frame'>微信公眾號/設定與開發/開發介面管理</a>中獲取"
+    },
+    "weixin_app_secret": {
+      "label": "開發者密碼（AppSecret）",
+      "info": "在<a href='https://mp.weixin.qq.com/cgi-bin/frame'>微信公眾號/設定與開發/開發介面管理</a>取得"
+    },
+    "weixin_enabled": {
+      "label": "是否啟用微信分享",
+      "info": "提供網站頁面微信分享的能力</br>1.請在微信公眾號中配寘ip白名單（ip: ${service_ip}），配寘後將有一段時間的生效延遲。 </br>2.檢查是否開啟微信分享許可權，微信公眾號/設定與開發/開發介面管理：<a href='https://mp.weixin.qq.com/cgi-bin/frame'>網頁服務/分享介面</a>。</br>3.分享連結是否為卡片：從卡片形式進入分享卡片形式，連結形式進入分享連結形式； 網頁初始連結分享可由公司的服務號中或收藏後進行卡片分享（此規則為微信分享限制）。"
+    },
+    "weixin_debug": {
+      "label": "是否開啟debug提示",
+      "info": "請僅在配寘階段開啟此選項； 開啟後在訪問前端網站時若未正確配寘微信分享將自動提示錯誤資訊"
+    }
+  },
+  "ai_chat": {
+    "title": "AI 搜尋",
+    "enable_ai_chat_search": {
+      "label": "在搜尋頁顯示 AI 回答",
+      "info": "網站已開通 AI 搜尋時，搜尋頁會依關鍵字直接作答。取消勾選後只保留關鍵字結果。"
+    },
+    "ai_search_completed_text": {
+      "label": "AI 回答結束語",
+      "info": "回答結束後附加的一句話。留空則使用預設結束語。"
+    }
   }
 }

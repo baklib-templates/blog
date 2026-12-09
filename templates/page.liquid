@@ -104,6 +104,49 @@
       "images/theme/${lang}/page.png"
     ],
     "sub_page_templates": ["page"],
+    "context_schema": {
+      "key": "blog",
+      "label": "博客文章",
+      "version": 1,
+      "content_types": [
+        {
+          "key": "article",
+          "label": "文章",
+          "templates": [
+            "page"
+          ],
+          "fields": [
+            {
+              "key": "topics",
+              "label": "主题",
+              "type": "tags",
+              "policy": "ai_auto"
+            },
+            {
+              "key": "summary",
+              "label": "文章摘要",
+              "type": "textarea",
+              "policy": "ai_suggest"
+            },
+            {
+              "key": "key_points",
+              "label": "主要观点",
+              "type": "textarea",
+              "policy": "ai_suggest"
+            }
+          ],
+          "relations": [
+            {
+              "type": "related_to",
+              "label": "相关文章",
+              "inverse": "related_to",
+              "cardinality": "many",
+              "policy": "suggest"
+            }
+          ]
+        }
+      ]
+    },
     "settings": [
       {
         "id": "title",

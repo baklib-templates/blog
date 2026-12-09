@@ -122,6 +122,50 @@
   }
 }
 
+.ai-chat-status {
+  @apply min-h-[1.65em];
+}
+
+.chat-message {
+  @apply text-sm leading-relaxed text-base-content;
+
+  h1, h2, h3, h4 {
+    @apply mt-3 mb-2 font-semibold text-accent;
+  }
+
+  p {
+    @apply my-2;
+  }
+
+  ul {
+    @apply my-2 ml-5 list-disc;
+  }
+
+  ol {
+    @apply my-2 ml-5 list-decimal;
+  }
+
+  a {
+    @apply text-primary hover:underline;
+  }
+
+  blockquote {
+    @apply my-3 border-l-4 border-base-300 pl-3 text-base-content/80;
+  }
+
+  pre {
+    @apply my-3 overflow-x-auto rounded-box bg-base-200 p-3;
+  }
+
+  code {
+    @apply rounded bg-base-200 px-1.5 py-0.5 font-mono text-xs;
+  }
+
+  pre code {
+    @apply bg-transparent p-0 text-sm;
+  }
+}
+
 #page-content.ProseMirror a {
   word-break: break-all;
   @apply text-primary;

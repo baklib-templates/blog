@@ -32,6 +32,15 @@
       {% endif %}
     </div>
 
+    {% assign search_keywords = search.keywords | strip %}
+    {% if search_keywords == blank %}
+      {% assign search_keywords = params.q | strip %}
+    {% endif %}
+    {% capture show_ai_chat_flag %}{% render 'ai_chat_enabled' %}{% endcapture %}
+    {% if search_keywords != blank and show_ai_chat_flag != blank %}
+      {% render 'search_ai_answer', question: search_keywords %}
+    {% endif %}
+
     {% if search.keywords or search.tag %}
       <div class="min-h-[40vh]">
         {% if search.page_number == 1 %}

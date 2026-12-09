@@ -1,0 +1,16 @@
+apply: site_pages
+page_template: page
+ask_path: -/search
+arrangements:
+  - key: original
+    title: 文章留在原来的路径上
+    description: 新闻和公告按来源的网址或文件夹继续嵌套。
+    rule: original
+  - key: columns
+    title: 顶层目录变成文章栏目
+    description: 一个顶层文件夹对应一栏，文章放进该栏。
+    rule: top_folder
+  - key: flat
+    title: 文章平铺在首页下
+    description: 不建中间栏目，导入的文章都挂在首页。
+    rule: flat
