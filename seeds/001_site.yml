@@ -1,5 +1,5 @@
 site:
-  language: "en"
+  language: ""
   settings:
 
     # Feedback form and visit count (defaults match settings_schema.json)
@@ -20,7 +20,7 @@ site:
     footer_menu_html: |
       <a href="/" class="text-white hover:underline">Back to site</a>
       <a href="/s/about" class="text-white hover:underline">Theme guide</a>
-      <a href="https://www.baklib.cn" class="text-white hover:underline" target="_blank" rel="noopener noreferrer">Baklib</a>
+      <a href="https://www.baklib.com" class="text-white hover:underline" target="_blank" rel="noopener noreferrer">Baklib</a>
 
     # Page seeds list flat tag names (seeds/002_pages.yml). Initialization reuses or
     # creates those site tags and stores their iids. Demo names: Blog, News, Announcement, Notice, Tutorial

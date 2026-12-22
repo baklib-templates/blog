@@ -13,9 +13,9 @@
       "title_unposted": "提交回饋"
     },
     "page_tools": {
-      "copy_page_label": "Copy",
+      "copy_page_label": "複製 Markdown",
       "copy_page_description": "Copy this page as Markdown for LLMs",
-      "ask_ai_label": "Ask",
+      "ask_ai_label": "AI 閱讀",
       "open_in_chatgpt": "Open in ChatGPT",
       "open_in_claude": "Open in Claude",
       "open_in_doubao": "Open in Doubao",
